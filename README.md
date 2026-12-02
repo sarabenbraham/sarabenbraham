@@ -158,8 +158,13 @@ I also work as an **online tutor in algorithms and data structures**. Teaching h
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sarabenbraham&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=2DD4BF&icon_color=2DD4BF" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarabenbraham&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=2DD4BF" alt="Top languages"/>
+[![Followers](https://img.shields.io/github/followers/sarabenbraham?style=for-the-badge&logo=github&color=0f2027&labelColor=203a43)](https://github.com/sarabenbraham?tab=followers)
+[![Public repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsarabenbraham&query=%24.public_repos&label=Public%20repos&style=for-the-badge&logo=github&color=0f2027&labelColor=203a43)](https://github.com/sarabenbraham?tab=repositories)
+[![Profile views](https://komarev.com/ghpvc/?username=sarabenbraham&label=Profile%20views&style=for-the-badge&color=2c5364)](https://github.com/sarabenbraham)
+
+<br/>
+
+<img src="https://ghchart.rshah.org/2DD4BF/sarabenbraham" alt="Sara's GitHub contribution chart" width="90%"/>
 
 </div>
 
