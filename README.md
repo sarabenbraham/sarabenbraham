@@ -2,171 +2,138 @@
 
 # Sara Benbraham
 
-**Étudiante ingénieure en informatique | Sécurité informatique**
+### Cyber Security Engineering Student · USTHB
 
-USTHB — Faculté d’Informatique · Algérie
+*Curious mind. Security-focused. Always building, testing and learning.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-sarabenbraham-181717?style=flat-square&logo=github)](https://github.com/sarabenbraham)
-[![Profile Views](https://komarev.com/ghpvc/?username=sarabenbraham&label=Visites%20du%20profil&color=6C63FF&style=flat-square)](https://github.com/sarabenbraham)
+<br/>
+
+**Cyber Security** &nbsp;·&nbsp; **Networks** &nbsp;·&nbsp; **Distributed Systems** &nbsp;·&nbsp; **Cloud & AI**
+
+<br/>
+
+[GitHub](https://github.com/sarabenbraham) &nbsp;·&nbsp; [Email](mailto:sarabenbraham9@gmail.com)
 
 </div>
 
 ---
 
-## Profil
+## Hey, welcome to my GitHub! 👋
 
-Je suis étudiante en **troisième année du cycle ingénieur en informatique, spécialité Sécurité informatique**, à l’Université des Sciences et de la Technologie Houari-Boumediene (USTHB).
+I'm Sara, a **4th-year engineering student in Cyber Security** at the University of Science and Technology Houari Boumediene (USTHB), Algeria.
 
-Je m’intéresse particulièrement à la cybersécurité, aux réseaux, aux systèmes distribués et au cloud computing. Mes projets universitaires et mes expériences pratiques me permettent de développer mes compétences en programmation, en conception d’applications et en administration d’environnements informatiques.
+I'm interested in understanding how systems work, how they communicate, and — most importantly — how to make them more secure. I enjoy moving between different areas of computer science: from low-level programming and networks to web development, distributed systems and artificial intelligence.
 
-J’accorde une importance particulière à la rigueur, à la compréhension des problématiques techniques et au travail en équipe.
+This GitHub is where I document that journey: university projects, experiments, tools I'm developing and things I'm learning along the way.
 
-## Domaines d’intérêt
+## What I'm interested in
 
-- **Cybersécurité :** analyse statique de malwares, sécurité des systèmes et outils d’audit.
-- **Réseaux et systèmes :** configuration réseau, environnements Linux et virtualisation.
-- **Développement logiciel :** conception d’applications web et programmation orientée objet.
-- **Systèmes distribués et cloud :** organisation des données, environnements virtualisés et déploiement.
-- **Informatique théorique :** probabilités, chaînes de Markov et processus stochastiques.
+| 🔐 Cyber Security | 🌐 Networks & Systems |
+|:--|:--|
+| Malware analysis, security assessment, cryptography and security tools. | Network architecture, system administration, Linux, virtualization and distributed systems. |
 
-## Compétences techniques
+| ☁️ Cloud & Infrastructure | 🧠 AI & Research |
+|:--|:--|
+| Cloud environments, deployment, containers and infrastructure. | AI applied to cybersecurity, cryptanalysis and intelligent security tools. |
 
-### Langages
+## Things I've been working on
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+A selection of academic and collaborative projects. Some are completed; others are still evolving.
 
-### Développement et bases de données
+### 🔎 AspisAI — AI-powered Cybersecurity Assistant
+**Collaborative project · AI-Cryptanalysis**
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle_SQL-F80000?style=flat-square&logo=oracle&logoColor=white)
+An assistant designed to interpret cybersecurity tasks expressed in natural language and coordinate the tools and components needed to carry them out.
 
-### Systèmes, réseaux et outils
+The project explores a workflow connecting task interpretation, security-tool execution, result parsing and report generation.
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![WSL2](https://img.shields.io/badge/WSL2-0078D4?style=flat-square&logo=windows&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
+*Focus areas:* cybersecurity automation · AI agents · tool orchestration · report generation
 
-## Expériences
+### 🛡️ Static Malware Analyzer
+A Python-based project focused on examining files without executing them and identifying potentially suspicious patterns.
 
-### Stagiaire en développement — ICOSNET SPA, Direction des systèmes d’information (DSI)
-*Stage académique · 2025–2026*
+*Focus areas:* static analysis · file inspection · suspicious indicators
 
-Participation, en binôme, à la conception et au développement d’une plateforme web interne destinée à assurer la traçabilité des applications et de leurs informations.
+### 🗂️ Application Traceability Platform — ICOSNET
+A web application developed as part of an academic internship project within the IT department. Its purpose is to centralize application information and support a structured validation workflow.
 
-- Développement de l’application avec **Python, Django et PostgreSQL**.
-- Conception d’interfaces avec les templates Django, HTML, CSS et JavaScript.
-- Mise en place d’une gestion des utilisateurs et des rôles.
-- Implémentation d’un circuit de validation impliquant les responsables concernés.
-- Utilisation de Git et GitHub pour la gestion du code source.
+*Technologies:* Python · Django · PostgreSQL · HTML · CSS · JavaScript
 
-### Tutrice en ligne — Algorithmique et structures de données
+### 🔄 ETL Pipeline
+A data-engineering project covering the main stages of an ETL workflow: extracting, transforming and loading data.
 
-- Accompagnement d’étudiants dans l’apprentissage de l’algorithmique et des structures de données.
-- Explication de notions telles que les algorithmes de tri, la récursivité, les listes chaînées, les arbres et les structures de fichiers.
-- Adaptation des explications au niveau et aux difficultés des apprenants.
+*Technology:* Python
 
-## Projets
+### 🌐 University Web Platform
+A web platform designed for students and university staff, with authentication and role-based access.
 
-### AspisAI — Assistant de cybersécurité basé sur l’IA
-*Projet collaboratif en cours*
+*Technologies:* PHP · MySQL · JavaScript
 
-Conception d’un assistant destiné à interpréter des demandes en langage naturel et à organiser l’exécution d’outils de cybersécurité. Le projet vise à structurer le traitement des tâches, l’exploitation des résultats et la génération de rapports.
+### 🛒 Stock Management Application
+A collaborative web application for product management and stock monitoring.
 
-- Définition d’une architecture articulée autour de l’interprétation de la demande, de l’orchestration des outils, de l’analyse des résultats et de la production d’un rapport.
-- Travail en équipe avec des étudiants en cybersécurité, intelligence artificielle et génie logiciel.
+*Technologies:* PHP · MySQL
 
-### Plateforme de traçabilité applicative — ICOSNET
-*Projet réalisé dans le cadre d’un stage académique*
+### 📱 Mobile Application
+A Flutter application using Firebase services for authentication and data management, with image selection functionality.
 
-Développement d’une application web interne permettant de centraliser les informations relatives aux applications et de suivre leur circuit de validation.
+*Technologies:* Flutter · Dart · Firebase Authentication · Cloud Firestore
 
-**Technologies :** Python, Django, PostgreSQL, HTML, CSS, JavaScript.
+### 🧩 Distributed File System
+An academic project exploring file organization and block management using linked data structures.
 
-### Analyseur statique de malwares
-Développement d’un outil d’analyse statique visant à examiner des fichiers et à repérer des indicateurs ou motifs potentiellement suspects, sans exécuter les fichiers analysés.
+*Technology:* C
 
-**Technologie :** Python.
+### 🎮 UNO — Object-Oriented Programming
+A Java implementation of the UNO card game, applying object-oriented programming concepts and handling game turns and player interactions.
 
-### Système de fichiers distribué
-Projet portant sur la représentation et l’organisation de données à l’aide de structures chaînées, avec un intérêt particulier pour la gestion des blocs et les mécanismes de stockage.
+*Technology:* Java
 
-**Technologie :** C.
+### 🖥️ Networks & Virtualization Labs
+Practical work involving Kali Linux virtual machines, static IP configuration, SSH communication and VirtualBox network modes.
 
-### Pipeline ETL
-Conception d’un processus d’extraction, de transformation et de chargement de données dans le cadre de travaux pratiques en ingénierie des données.
-
-**Technologie :** Python.
-
-### Plateforme web universitaire
-Réalisation d’une application web destinée aux étudiants et au personnel, intégrant l’authentification et une gestion des accès selon les rôles.
-
-**Technologies :** PHP, MySQL, JavaScript.
-
-### Application de gestion de stock
-Développement en équipe d’une application web pour la gestion des produits et le suivi des stocks.
-
-**Technologies :** PHP, MySQL.
-
-### Application mobile avec Flutter et Firebase
-Réalisation d’une application mobile intégrant l’authentification Firebase, Cloud Firestore et la sélection d’images.
-
-**Technologies :** Flutter, Dart, Firebase.
-
-### Jeu UNO — Programmation orientée objet
-Développement d’un jeu UNO en Java mettant en œuvre les principes de la programmation orientée objet, la gestion des tours et les interactions entre joueurs.
-
-**Technologie :** Java.
-
-### Travaux pratiques — Réseaux et virtualisation
-Configuration d’environnements Kali Linux sous VirtualBox, mise en place d’adresses IP statiques et établissement de connexions SSH entre machines virtuelles.
-
-**Outils :** Kali Linux, VirtualBox.
-
-### Travaux pratiques — Bases de données objet-relationnelles
-Manipulation de types objets, de tables imbriquées, de VARRAY et d’opérations SQL avec Oracle SQL*Plus.
-
-**Technologie :** Oracle SQL.
-
-## Statistiques GitHub
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sarabenbraham&show_icons=true&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sarabenbraham&layout=compact&hide_border=true)
-
-</div>
-
-## Contact
-
-- **Email personnel :** [sarabenbraham9@gmail.com](mailto:sarabenbraham9@gmail.com)
-- **Email universitaire :** [sara.benbraham@etu.usthb.dz](mailto:sara.benbraham@etu.usthb.dz)
-- **GitHub :** [github.com/sarabenbraham](https://github.com/sarabenbraham)
+*Tools:* Kali Linux · VirtualBox
 
 ---
 
+## My technical toolbox 🧰
+
+These are technologies and tools I have used across coursework, labs and projects. My experience varies by technology, and I'm continuously improving through practice.
+
+**Programming**
+
+`C` `C++` `Java` `Python` `JavaScript` `PHP` `Dart` `SQL`
+
+**Web & Application Development**
+
+`Django` `HTML` `CSS` `Flutter` `Firebase`
+
+**Databases**
+
+`PostgreSQL` `MySQL` `SQLite` `Oracle SQL`
+
+**Systems, Networking & Tools**
+
+`Linux` `Kali Linux` `Windows` `Git` `GitHub` `VirtualBox` `Cisco Packet Tracer` `VS Code` `MATLAB` `Docker` `WSL2` `Apache`
+
+## Beyond writing code
+
+I also work as an **online tutor in algorithms and data structures**. Teaching has helped me develop a clearer way of explaining technical concepts, break down complex problems and adapt to different learning needs.
+
+I value curiosity, consistency, collaboration and understanding the reasoning behind a solution — not just making it work.
+
+## Let's connect 💬
+
+I'm always glad to exchange ideas, discuss technical projects and connect with people interested in cybersecurity, systems and research.
+
+- **Personal email:** [sarabenbraham9@gmail.com](mailto:sarabenbraham9@gmail.com)
+- **University email:** [sara.benbraham@etu.usthb.dz](mailto:sara.benbraham@etu.usthb.dz)
+- **GitHub:** [@sarabenbraham](https://github.com/sarabenbraham)
+
 <div align="center">
 
-*Merci de visiter mon profil. N’hésitez pas à consulter mes dépôts GitHub.*
+---
+
+*Thanks for stopping by. Feel free to explore my repositories! 🌷*
 
 </div>
